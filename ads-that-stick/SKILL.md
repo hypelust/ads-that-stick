@@ -1,0 +1,123 @@
+---
+name: "ads-that-stick"
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 35 ad formats with templates, plus a short video ad script."
+---
+
+# Ads That Stick: 35 formats that sell
+
+Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
+
+## Step 1: Get the brief
+Ask only for what is missing, in one message:
+1. What is the product, and who is it for?
+2. What is the offer (price, discount, trial, deadline)?
+3. What real proof exists (reviews, numbers, results, customer messages)?
+4. Where will it run (Instagram, Facebook, TikTok, X, Reddit)?
+5. Which ads do you like, and what do you like about them?
+
+Use the brand's own logo, colors and fonts.
+
+## Step 2: Pick formats
+Choose 3 to 5 formats from different groups, so the test compares different ideas and not small variations.
+- Cold audience that does not know the product: Bold hooks, Explain it fast
+- Audience comparing options: Tier list, Let's talk numbers, X signs you, Sourcing
+- Warm audience that visited before: Notification offer, Free ticket, WhatsApp text, Receipt
+- New launch: Censored, Breaking news, X for X
+- Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer
+
+## Step 3: Build
+- One ad, one idea. If it needs a second message, make a second ad.
+- The hook is the biggest thing on the image and reads in under 2 seconds on a phone.
+- Keep it to about 20 words on the image. Details go in the caption.
+- Show the product or its real interface clearly.
+- For depth, let the product overlap the headline a little, with every word still readable.
+- Use photos with empty space (sky, wall, soft gradient) where the text will sit, and tighten the letter spacing on big headlines (not in Arabic).
+- One call to action that says what happens next.
+- Sizes: 1080 x 1350 (4:5) for feeds, 1080 x 1080 (1:1) for square, 1080 x 1920 (9:16) for stories and reels. On 9:16 keep text away from the top and bottom, where the app places its own buttons.
+- Avoid the AI look: no purple gradients, glows, robots, sparkles or stock 3D shapes.
+- Write without em dashes or double dashes.
+
+## Step 4: Keep it true
+- Use only real reviews, messages, numbers, prices and deadlines. If proof is missing, ask for it or pick a format that does not need it. Never invent it.
+- Formats that look like something else (news, chat, search, email, notification) borrow the style only. Keep the brand visible, so nobody mistakes the ad for a real article, message or system alert.
+- Do not use another company's logo, or a customer's name or photo, without permission.
+- Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
+
+## The 35 formats
+The examples use invented products. Replace every detail with real ones.
+
+### Bold hooks
+1. **Censored.** Blur the product and tease it. Template: "[Product type] coming [date]." Example: a blurred box with "Something quieter is coming. 12 March."
+2. **The truth.** Say what the industry avoids saying. Template: "The truth about [category]: [honest fact]." Example: "The truth about cheap desk chairs: you buy them twice."
+3. **Don't be an idiot.** A cheeky nudge toward the deal. Joke about the choice, not the person. Template: "Don't [bad choice]. [Offer]." Example: "Don't pay full price. Buy 3, get 2 free."
+4. **Zero stars.** A funny bad review from someone who loses when the product works. It must be obviously a joke. Template: "Zero stars. [Complaint]." signed by the problem. Example: "Zero stars. Can't get in anymore. Signed, the mosquitoes."
+5. **Avoid this.** Tell the wrong buyer to stay away. Template: "This isn't for everyone. It's for [audience]." Example: "This planner isn't for everyone. It's for people with 3 jobs."
+6. **Side effect.** Admit a small flaw, then land the benefit. Template: "I hate [small flaw], but [big benefit]." Example: "I hate the color, but I haven't lost my keys since May."
+7. **Stat headline.** Put the cost of the problem next to the price. Template: "[Problem] costs [amount]. [Product] costs [price]." Example: "A lost suitcase costs $900. This tag costs $19." Needs a source.
+
+### Explain it fast
+8. **X for X.** Explain the product through something known. Template: "Like [known thing], but for [new use]." Example: "Like a personal trainer, but for your handwriting."
+9. **Venn diagram.** Two needs, with the product in the overlap. Template: "[Benefit A] + [Benefit B] = [product]." Example: "Looks formal" and "Feels like pajamas", with the trousers in the middle.
+10. **Tier list.** Rank the options from S to D, with the product on top and a reason for each. Template: "[Category], ranked." Example: "Ways to wake up, ranked", with the sunrise lamp in S. Compare types of solution, not rival brands, unless there is proof.
+11. **Let's talk numbers.** Product on one side, 3 big real figures on the other. Template: "[Number]% said [result]." Example: "94% reordered within 60 days." Needs a source line.
+12. **X signs you.** A checklist of problems the product solves. Template: "5 signs you [problem]." Example: "5 signs you bought the wrong backpack."
+13. **Daily use does X.** Product in the center, with daily benefits around it. Template: "What [thing] needs every day." Example: "What your plants need every day", with light, water and food around the product.
+14. **Whiteboard.** A handwritten question, chart or tally on a real board. Template: "[Question]?" with 3 answers. Example: "How often do you back up your photos?" with tally marks under each answer.
+
+### Looks like something else
+15. **Song playlist.** Playlist titles that read as a message. Template: a playlist named "[customer moment]" with invented track titles that form a sentence. Example: "my Monday coffee order". Avoid real song and artist names.
+16. **Science article.** A headline and photo in an article layout. Template: "[Brand] [did a surprising true thing]." Example: "Tea brand throws out a full batch after one failed taste test." It must have happened.
+17. **Email screenshot.** A short email from the founder or a customer. Template: subject "[Honest line]", then 3 short sentences. Example: subject "We made too many", then the offer.
+18. **Reddit style.** A plain question and an honest answer in a thread layout. Template: "Has anyone actually tried [product]?" Example: a question about standing desks, with the brand answering openly as itself.
+19. **WhatsApp text.** A real customer message in a chat bubble. Template: the message, with one short line below it. Example: "Arrived this morning, my son won't take it off." Use real messages, with permission.
+20. **Breaking news.** A news banner for a launch or restock. Template: "Breaking: [product] just [event]." Example: "Breaking: the green one is back. $40."
+21. **Receipt.** A printed receipt that shows value or savings. Template: items, prices and a total that makes the point. Example: "Coffee out x 20: $100. Coffee at home x 20: $14."
+22. **Notification offer.** The deal as an alert on a lock screen. Template: "[Offer]. [Why now]." Example: "Paris, $360 return. Fares like this usually last 2 to 3 days."
+23. **Google search.** A search bar with the customer's exact question. Template: "[what they type]" with the product as the answer below. Example: "desk lamp that doesn't hurt my eyes". Use a generic search bar, not the Google logo.
+
+### Interactive or offer
+24. **Tap your goals.** A grid of buttons that invites a tap. Template: "Tap your [goal]" with 6 to 9 options. Example: "Tap your bedtime", from 9 pm to 1 am. The landing page must continue from that choice.
+25. **Quiz.** One question that sorts the viewer. Template: "Which [type] are you?" with 3 or 4 options. Example: "What kind of packer are you?" leading to the right bag.
+26. **Free ticket.** The offer as a tear-off ticket or coupon. Template: "[Discount] for [time]. Code [CODE]." Example: "50% off for 50 minutes, 5 pm. Code FIFTY."
+27. **Demographic callout.** Speak to one group about its situation. Template: "[Group]: [relevant fact or offer]." Example: "New homeowners: check your boiler before November." Many platforms restrict implying personal details such as health, age or money problems, so speak about the situation.
+
+### Visual style and content
+28. **Native.** A photo that looks like a normal post, with a very small product label. Template: a real moment, one line of text. Example: a man leaning on his car, with the shirt name in small type.
+29. **Doodle.** A rough drawing by hand with a joke. Template: "[Reason for the bad drawing]. [Product line]." Example: "Our designer is on holiday. The sale isn't."
+30. **Cartoon.** Simple line art drawn over a real product photo. Template: the product becomes a character. Example: a stick figure sitting on a coffee cup.
+31. **Recipes.** Teach something that uses the product. Template: "How to make [result]." Example: "How to make 5 minute flatbread", with the pan in every frame.
+32. **Sourcing.** Show how and where it is made. Template: "Inside [place]: [detail]." Example: "Inside our workshop: 41 stitches per strap."
+33. **Greenscreen.** A person in front of a page, review or screenshot, pointing at it. Template: "[Reaction] to [thing behind them]." Example: the founder reacting to a real 1 star review.
+34. **Partnership carousels.** A creator or expert presents their picks. Template: "I'm a [job]. These are my top 5." Example: "I'm a pastry chef. These are my top 5 tools." Label it as a paid partnership.
+35. **Text on skin.** The message written on a hand or arm. Template: 3 to 6 words. Example: "Ask me about my sleep" on a palm.
+
+## Short video ads: the proof script
+For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
+
+1. **Result first (0 to 3 s).** Open on the proof, not the logo. Template: "Look how much [result] from just [small effort]." Example: "Look how much dust came out of one pillow."
+2. **Problem (3 to 9 s).** Show the damage up close and tie it to right now, such as a season or event. Example: "Winter is back, and so is the damp."
+3. **Product (9 to 15 s).** Show it being used in one simple movement, with one line on what it does.
+4. **Time-stamped proof (15 to 27 s).** The same product at different moments, with a label on screen. Template: "48 hours later", then "One week later". Use at least 2 real cases, filmed at the real times.
+5. **Call to action (last 5 to 8 s).** Give the cost of waiting, then one clear way to order. Keep the website or the chat contact on screen until the end, and repeat it on the end card.
+
+Rules:
+- Subtitles on every line, in the audience's own dialect, because many people watch without sound.
+- The person speaks like a customer, not an announcer.
+- If the voice says "the link on screen", the link must be on screen.
+- AI-generated video is fine for mood shots and imagined scenes. Never use it for the result, a customer, a before and after, or the product doing something it cannot do.
+- Claim what the footage shows. "Collected this much in a week" is stronger and safer than "removes all moisture".
+- Where people often order by chat, as in Lebanon, offer WhatsApp next to the website.
+- Turn the best frame into a static ad: the proof photo with its time label works alone.
+
+## Step 5: Deliver
+For each ad give: the format name, why it fits this audience, the text on the image, a short layout description, the caption, the call to action and the size. When image or design tools are available, build the ad too.
+
+Suggest a simple test: run 3 to 5 formats with the same offer, audience and budget, keep the winner, then make new versions of that one.
+
+## Final checklist
+- Does the hook read in under 2 seconds on a phone?
+- Is there one idea and one call to action?
+- Is every number, review, price and deadline real?
+- Is the brand visible, especially in formats that look like something else?
+- Does the landing page repeat the same offer and wording?
+- Do the ads in the set test different ideas?
