@@ -2,7 +2,7 @@
 
 A skill for Claude that plans, writes and designs social media ads people notice and remember.
 
-Ads That Stick gives Claude 35 ad formats, each with a template and an example, plus a 5 part script for short video ads. It covers static images, carousels, stories and reels.
+Ads That Stick gives Claude 37 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
 
 ## What it does
 
@@ -12,7 +12,7 @@ Ads That Stick gives Claude 35 ad formats, each with a template and an example, 
 - **Keeps it true.** Reviews, numbers, prices and deadlines must be real. If proof is missing, Claude asks for it or picks a format that doesn't need it. AI-generated video is never used as proof.
 - **Gives you everything per ad.** You get the text on the image, layout, caption, call to action, size and a simple test plan.
 
-## The 35 formats
+## The 37 formats
 
 | Group | Formats | Count |
 |---|---|---|
@@ -20,9 +20,9 @@ Ads That Stick gives Claude 35 ad formats, each with a template and an example, 
 | Explain it fast | X for X, Venn diagram, Tier list, Let's talk numbers, X signs you, Daily use does X, Whiteboard | 7 |
 | Looks like something else | Song playlist, Science article, Email screenshot, Reddit style, WhatsApp text, Breaking news, Receipt, Notification offer, Google search | 9 |
 | Interactive or offer | Tap your goals, Quiz, Free ticket, Demographic callout | 4 |
-| Visual style and content | Native, Doodle, Cartoon, Recipes, Sourcing, Greenscreen, Partnership carousels, Text on skin | 8 |
+| Visual style and content | Native, Doodle, Cartoon, Recipes, Sourcing, Greenscreen, Partnership carousels, Text on skin, Filling list, Swipe guide | 10 |
 
-The video script goes: result first, problem, product, time-stamped proof, call to action.
+The video script goes: result first, problem, product, time-stamped proof, call to action. Two or three effects at most, each with a job.
 
 ## Install
 
@@ -54,6 +54,7 @@ cp -r ads-that-stick/ads-that-stick ~/.claude/skills/
 - "Write a receipt ad for this offer."
 - "Turn this customer review into a WhatsApp style ad."
 - "Write a 30 second video ad script for this product."
+- "Make a swipe guide people will save about this topic."
 
 ## Works well with
 
