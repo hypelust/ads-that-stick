@@ -1,9 +1,9 @@
 ---
 name: "ads-that-stick"
-description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 35 ad formats with templates, plus a short video ad script."
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 37 ad formats with templates, plus a short video ad script."
 ---
 
-# Ads That Stick: 35 formats that sell
+# Ads That Stick: 37 formats that sell
 
 Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
 
@@ -23,7 +23,8 @@ Choose 3 to 5 formats from different groups, so the test compares different idea
 - Audience comparing options: Tier list, Let's talk numbers, X signs you, Sourcing
 - Warm audience that visited before: Notification offer, Free ticket, WhatsApp text, Receipt
 - New launch: Censored, Breaking news, X for X
-- Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer
+- Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer, Filling list
+- Teaching something people want to keep: Swipe guide, Filling list, Recipes
 
 ## Step 3: Build
 - One ad, one idea. If it needs a second message, make a second ad.
@@ -43,7 +44,7 @@ Choose 3 to 5 formats from different groups, so the test compares different idea
 - Do not use another company's logo, or a customer's name or photo, without permission.
 - Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
 
-## The 35 formats
+## The 37 formats
 The examples use invented products. Replace every detail with real ones.
 
 ### Bold hooks
@@ -90,6 +91,8 @@ The examples use invented products. Replace every detail with real ones.
 33. **Greenscreen.** A person in front of a page, review or screenshot, pointing at it. Template: "[Reaction] to [thing behind them]." Example: the founder reacting to a real 1 star review.
 34. **Partnership carousels.** A creator or expert presents their picks. Template: "I'm a [job]. These are my top 5." Example: "I'm a pastry chef. These are my top 5 tools." Label it as a paid partnership.
 35. **Text on skin.** The message written on a hand or arm. Template: 3 to 6 words. Example: "Ask me about my sleep" on a palm.
+36. **Filling list.** For video. All the empty numbers are on screen from the first second and fill in one by one, so people stay to see the last. Template: "[Number] [useful things] in [time]", with a small demo under the list for each one. Example: "7 ways to fold a shirt in 20 seconds", with a timer running. Give each point about 1 to 3 seconds, keep the best one for last, and let the product do one of them. The number and the time must be true.
+37. **Swipe guide.** A carousel worth saving. Template: cover with the promise, then one item per slide with its name, what you get and where to find it, then a last slide that says which one to start with. Example: "6 stretches for people who sit all day", ending with "Sore neck? Start with 2." Show the slide number, such as 3/8, keep the same layout on every slide, and put the product on one slide, not on all of them.
 
 ## Short video ads: the proof script
 For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
@@ -109,6 +112,13 @@ Rules:
 - Where people often order by chat, as in Lebanon, offer WhatsApp next to the website.
 - Turn the best frame into a static ad: the proof photo with its time label works alone.
 
+### Movement on screen
+- Pick 2 or 3 effects for the whole video, and give each one a job. More than that looks like a template.
+- Good jobs: a fast zoom through to open, a word popping in as it is said, a number counting up to the real price or result, a stamp for a final status such as "Sold out", one sweep of light over the product when it is revealed.
+- Skip glitch effects and a shake on every cut. They pull the eye away from the product.
+- The first frame already shows the hook in full, because it is also the picture people see before the video plays.
+- Nothing flashes more than 3 times in one second, because fast flashes can trigger seizures.
+
 ## Step 5: Deliver
 For each ad give: the format name, why it fits this audience, the text on the image, a short layout description, the caption, the call to action and the size. When image or design tools are available, build the ad too.
 
@@ -121,3 +131,4 @@ Suggest a simple test: run 3 to 5 formats with the same offer, audience and budg
 - Is the brand visible, especially in formats that look like something else?
 - Does the landing page repeat the same offer and wording?
 - Do the ads in the set test different ideas?
+- In a video, does the first frame show the hook, and does every effect have a job?
