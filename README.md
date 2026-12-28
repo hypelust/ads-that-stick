@@ -57,7 +57,9 @@ cp -r ads-that-stick/ads-that-stick ~/.claude/skills/
 
 ## Works well with
 
-[Smooth Operator](https://github.com/hypelust/smooth-operator), a skill for websites and landing pages.
+- [Smooth Operator](https://github.com/hypelust/smooth-operator), for websites that feel crafted, not generated.
+- [SEO Scout](https://github.com/hypelust/seo-scout), for getting found on Google and in AI answers.
+- [Boost Your Mac](https://github.com/hypelust/boostyourmac), for a clean and quick Mac without a paid cleaner app.
 
 ## License
 
