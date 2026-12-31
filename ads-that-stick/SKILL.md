@@ -1,9 +1,9 @@
 ---
 name: "ads-that-stick"
-description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 37 ad formats with templates, plus a short video ad script."
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 38 ad formats with templates, plus a short video ad script."
 ---
 
-# Ads That Stick: 37 formats that sell
+# Ads That Stick: 38 formats that sell
 
 Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
 
@@ -25,9 +25,13 @@ Choose 3 to 5 formats from different groups, so the test compares different idea
 - New launch: Censored, Breaking news, X for X
 - Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer, Filling list
 - Teaching something people want to keep: Swipe guide, Filling list, Recipes
+- Selling a feeling, such as sleep, comfort, a gift or travel: The moment, Native, Sourcing
+
+Cover more than one stage: one ad for people who do not know they have the problem, one for people comparing, one for people ready to buy. Many sets only have the last kind.
 
 ## Step 3: Build
 - One ad, one idea. If it needs a second message, make a second ad.
+- Sell the scene, not the feature. People forget numbers and remember what they can picture. Ask when and where the product helps, and what that person sees, hears or feels, then show that. Example: not "keeps drinks hot for 12 hours", but "3 pm, the meeting runs late, and the coffee is still hot." The number goes in the caption, as the proof.
 - The hook is the biggest thing on the image and reads in under 2 seconds on a phone.
 - Keep it to about 20 words on the image. Details go in the caption.
 - Show the product or its real interface clearly.
@@ -44,7 +48,7 @@ Choose 3 to 5 formats from different groups, so the test compares different idea
 - Do not use another company's logo, or a customer's name or photo, without permission.
 - Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
 
-## The 37 formats
+## The 38 formats
 The examples use invented products. Replace every detail with real ones.
 
 ### Bold hooks
@@ -93,6 +97,7 @@ The examples use invented products. Replace every detail with real ones.
 35. **Text on skin.** The message written on a hand or arm. Template: 3 to 6 words. Example: "Ask me about my sleep" on a palm.
 36. **Filling list.** For video. All the empty numbers are on screen from the first second and fill in one by one, so people stay to see the last. Template: "[Number] [useful things] in [time]", with a small demo under the list for each one. Example: "7 ways to fold a shirt in 20 seconds", with a timer running. Give each point about 1 to 3 seconds, keep the best one for last, and let the product do one of them. The number and the time must be true.
 37. **Swipe guide.** A carousel worth saving. Template: cover with the promise, then one item per slide with its name, what you get and where to find it, then a last slide that says which one to start with. Example: "6 stretches for people who sit all day", ending with "Sore neck? Start with 2." Show the slide number, such as 3/8, keep the same layout on every slide, and put the product on one slide, not on all of them.
+38. **The moment.** One exact time and place where the product matters, and nothing else. Template: "[Time]. [Place]. [What happens]." with the product quietly in the picture. Example: "6:10. The baby is asleep at last. The door closes without a sound." for a soft door closer. No price and no list of features on the image. It must be something the product really does.
 
 ## Short video ads: the proof script
 For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
@@ -124,11 +129,19 @@ For each ad give: the format name, why it fits this audience, the text on the im
 
 Suggest a simple test: run 3 to 5 formats with the same offer, audience and budget, keep the winner, then make new versions of that one.
 
+### After the first results
+- Leave a winner alone. Make a copy and change one thing there, starting with the headline or the first 3 seconds.
+- A post that already did well without money is a good candidate for the next ad.
+- Judge by sales or leads once enough of them came in, not after one good day. Many clicks and few sales often mean that the page does not keep the promise of the ad.
+- A competitor's ad that has run for months is a hint that it works. Look in the public ad library (Meta, Google and TikTok have one), learn the idea, and never copy the ad.
+
 ## Final checklist
 - Does the hook read in under 2 seconds on a phone?
 - Is there one idea and one call to action?
+- Can people picture the scene with their eyes closed?
 - Is every number, review, price and deadline real?
 - Is the brand visible, especially in formats that look like something else?
 - Does the landing page repeat the same offer and wording?
 - Do the ads in the set test different ideas?
+- Is there an ad for people who do not know the problem yet?
 - In a video, does the first frame show the hook, and does every effect have a job?
