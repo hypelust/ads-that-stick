@@ -1,9 +1,9 @@
 ---
 name: "ads-that-stick"
-description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 44 ad formats with templates, plus a short video ad script."
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 49 ad formats with templates, plus a short video ad script."
 ---
 
-# Ads That Stick: 44 formats that sell
+# Ads That Stick: 49 formats that sell
 
 Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
 
@@ -19,6 +19,16 @@ Before writing, read real reviews, support messages and the comments under older
 
 Use the brand's own logo, colors and fonts.
 
+### Is the offer strong enough?
+A good ad cannot save a weak offer. Answer four questions first, and fix the weakest one before writing:
+- What do people get in the end, in their own words?
+- Why should they believe it: proof, a guarantee, a test?
+- How soon do they see the first result?
+- How much work is it for them?
+Example: a course does not sell with "40 lessons". It sells with "Your first song on day 2, 10 minutes a day, or your money back", when that is true.
+
+Then write down the three biggest doubts people have. "Too expensive" often means "I am not sure it works for me", and "I have no time" often means "this looks like work". Each doubt can be its own ad (format 47).
+
 ## Step 2: Pick formats
 Choose 3 to 5 formats from different groups, so the test compares different ideas and not small variations.
 - Cold audience that does not know the product: Bold hooks, Explain it fast
@@ -26,8 +36,10 @@ Choose 3 to 5 formats from different groups, so the test compares different idea
 - Warm audience that visited before: Notification offer, Free ticket, WhatsApp text, Receipt
 - New launch or a real change: Censored, Breaking news, X for X, Important update
 - People who blame themselves for the problem: Not only you
+- People who are interested but hold back: Yes, but, The promise, The test
+- A founder or customer with a true story: The test, The expensive lesson
 - Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer, Filling list
-- Teaching something people want to keep: Swipe guide, Filling list, Recipes
+- Teaching something people want to keep: Swipe guide, Filling list, Recipes, How to without, In plain sight
 - Selling a feeling, such as sleep, comfort, a gift or travel: The moment, Native, Sourcing
 
 Cover more than one stage: one ad for people who do not know they have the problem, one for people comparing, one for people ready to buy. Many sets only have the last kind.
@@ -51,7 +63,7 @@ Cover more than one stage: one ad for people who do not know they have the probl
 - Do not use another company's logo, or a customer's name or photo, without permission.
 - Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
 
-## The 44 formats
+## The 49 formats
 The examples use invented products. Replace every detail with real ones.
 
 ### Bold hooks
@@ -110,6 +122,13 @@ The examples use invented products. Replace every detail with real ones.
 43. **Not only you.** Tell people the problem is normal, then show the way out. Template: "You're not bad at [thing]. [Why it's hard]." Example: "You're not bad at houseplants. Your window faces north." for a plant lamp. No shame, and no medical claims.
 44. **Turned up to ten.** One exaggerated picture of the problem with a very plain headline. Template: "[Problem in 3 to 6 words]." Example: a suitcase as big as a bus, with "Packing for two days?" It must be clearly a joke, and never about someone's body.
 
+### True stories and real doubts
+45. **The test.** Somebody really did it, for a stated time. Template: "I [did this] for [time]. [What happened]." Example: "I slept on a buckwheat pillow for 30 nights. Night 4 was the hard one." Show photos or clips from different days, and keep the bad moment in, because it makes the rest believable.
+46. **The expensive lesson.** Somebody paid for the mistakes, so the viewer does not have to. Template: "I spent [amount] on [things]. [The one worth keeping]." Example: "I bought 11 umbrellas in two winters. I still have this one." The amount and the purchases must be real.
+47. **Yes, but.** The customer's real doubt is the headline, and one fact that can be checked is the answer. Template: "'[Doubt].' [Fact]." Example: "'It won't fit in my kitchen.' It's 21 cm wide, like a sheet of paper." One doubt for each ad, in the words people really use.
+48. **In plain sight.** Something useful in a thing people already own. Template: "[Familiar thing] can [do this]. Most people never try it." Example: "Your camera bag has a rain cover. It's in the bottom pocket." It works well for people who already bought, and for features nobody finds.
+49. **How to without.** The result, without the part people hate. Template: "How to [result] without [hated part]." Example: "How to repaint a room without moving the sofa." The ad shows the way in 3 steps, and the product does one of them.
+
 ## Short video ads: the proof script
 For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
 
@@ -129,6 +148,28 @@ Rules:
 - Where people often order by chat, as in Lebanon, offer WhatsApp next to the website.
 - Turn the best frame into a static ad: the proof photo with its time label works alone.
 
+### Write six openings, then choose
+The first line decides who stays, so never write only one. Write six, from at least three different kinds, and film the best two or three with the same video behind them.
+- A number: "3 of my 5 plants died in this window."
+- A test: "I wore the same shirt for 7 days."
+- A mistake: "I washed wool wrong for 10 years."
+- A find: "There is a second zipper in this bag."
+- A doubt: "'It looks cheap.' Look closer."
+- Against the usual advice: "Stop ironing linen."
+- The result: the clean window first, the product later.
+
+Then check each one:
+- It names the kind of answer. "A phone setting that saves battery" makes people curious. "You won't believe this" does not say what it is about, so people scroll on.
+- The video really gives what the line promises.
+- The first picture looks like a film paused in the middle of something: the hand is already pouring. No logo, no greeting, no slow start.
+- The text on screen has 3 to 7 words and sharpens the spoken line. The voice says "We washed this jacket fifty times", the text says "Wash 50".
+
+### Before it goes online
+- **Your own pictures.** Instagram does not recommend accounts to new people when most of their posts are copied from others. A border, a watermark or another speed does not make a video yours. Your own filming, voice or real editing does. An account gets back in when most of its posts from the last 30 days are its own.
+- **A clean file.** Export without the logo of another app. Instagram has said since 2021 that it shows videos with such marks to fewer new people. Your own logo is fine.
+- **Music you may use.** Songs from the normal library are not for ads. Use the library for businesses: the Commercial Music Library on TikTok, the Sound Collection on Facebook and Instagram. A track from one app is not automatically allowed on the other.
+- **A first line people can find.** Start the caption with the words a buyer would type: "Waterproof backpack for a 15 inch laptop" before the joke. Since July 2025, public posts of business and creator accounts on Instagram can also show up in Google.
+
 ### Movement on screen
 - Pick 2 or 3 effects for the whole video, and give each one a job. More than that looks like a template.
 - Good jobs: a fast zoom through to open, a word popping in as it is said, a number counting up to the real price or result, a stamp for a final status such as "Sold out", one sweep of light over the product when it is revealed.
@@ -146,12 +187,15 @@ Suggest a simple test: run 3 to 5 formats with the same offer, audience and budg
 - A post that already did well without money is a good candidate for the next ad.
 - Look where people leave, and change only that part. They scroll past: change the first picture. They leave after 3 seconds: change what comes next. They watch but do not tap: make the offer clearer. They tap but do not buy: fix the page.
 - Test a new idea cheaply first, as a simple image or a phone video. Pay for a real shoot only after the idea has worked.
+- An ad gets tired. When the same people see it more and more often, fewer of them tap and each sale costs more, keep the offer and change the picture or the first 3 seconds.
 - Judge by sales or leads once enough of them came in, not after one good day. Many clicks and few sales often mean that the page does not keep the promise of the ad.
 - A competitor's ad that has run for months is a hint that it works. Look in the public ad library (Meta, Google and TikTok have one), learn the idea, and never copy the ad.
 
 ## Final checklist
 - Does the hook read in under 2 seconds on a phone?
 - Is there one idea and one call to action?
+- Could a competitor put its name on this ad? Then it is too general. Add the fact only this product can claim.
+- Could someone repeat it to a friend in one sentence?
 - Can people picture the scene with their eyes closed?
 - Is every number, review, price and deadline real?
 - Is the brand visible, especially in formats that look like something else?
@@ -160,6 +204,12 @@ Suggest a simple test: run 3 to 5 formats with the same offer, audience and budg
 - Is there an ad for people who do not know the problem yet?
 - In a video, does the first frame show the hook, and does every effect have a job?
 - In a video, do the picture, the voice and the text each add something?
+- Is the music allowed for ads, and is the file free of other apps' logos?
 
 ## Credits
-Formats 39 to 44 and some notes on hooks and testing are based on ideas from Marketing Skills by Corey Haines, https://github.com/coreyhaines31/marketingskills, MIT License, rewritten in our own words with our own examples.
+Some formats from 39 on, and the notes on offers, openings and testing, are based on ideas from these skills, rewritten in our own words with our own examples:
+- Marketing Skills by Corey Haines, https://github.com/coreyhaines31/marketingskills, MIT License, Copyright (c) 2025 Corey Haines
+- Content Skills by Vyral, https://github.com/vyralcontent/content-skills, MIT License, Copyright (c) 2026 Vyral
+- Hormozi Skills by Alessandro Smedile, https://github.com/alexsmedile/hormozi-skills, MIT License, Copyright (c) 2026 Alessandro Smedile
+- Wondel.ai Skills, https://github.com/wondelai/skills, MIT License, Copyright (c) 2025 Wondel.ai sp. z o.o.
+- Agency Agents by Michael Sitarzewski, https://github.com/msitarzewski/agency-agents, MIT License, Copyright (c) 2025 Michael Sitarzewski
