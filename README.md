@@ -2,7 +2,7 @@
 
 A skill for Claude that plans, writes and designs social media ads people notice and remember.
 
-Ads That Stick gives Claude 38 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
+Ads That Stick gives Claude 44 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
 
 ## What it does
 
@@ -13,7 +13,7 @@ Ads That Stick gives Claude 38 ad formats, each with a template and an example, 
 - **Keeps it true.** Reviews, numbers, prices and deadlines must be real. If proof is missing, Claude asks for it or picks a format that doesn't need it. AI-generated video is never used as proof.
 - **Gives you everything per ad.** You get the text on the image, layout, caption, call to action, size, a simple test plan and what to do after the first results.
 
-## The 38 formats
+## The 44 formats
 
 | Group | Formats | Count |
 |---|---|---|
@@ -22,6 +22,7 @@ Ads That Stick gives Claude 38 ad formats, each with a template and an example, 
 | Looks like something else | Song playlist, Science article, Email screenshot, Reddit style, WhatsApp text, Breaking news, Receipt, Notification offer, Google search | 9 |
 | Interactive or offer | Tap your goals, Quiz, Free ticket, Demographic callout | 4 |
 | Visual style and content | Native, Doodle, Cartoon, Recipes, Sourcing, Greenscreen, Partnership carousels, Text on skin, Filling list, Swipe guide, The moment | 11 |
+| Promise, compare and surprise | The promise, With and without, Important update, The apology, Not only you, Turned up to ten | 6 |
 
 The video script goes: result first, problem, product, time-stamped proof, call to action. Two or three effects at most, each with a job.
 
