@@ -2,7 +2,7 @@
 
 A skill for Claude that plans, writes and designs social media ads people notice and remember.
 
-Ads That Stick gives Claude 49 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
+Ads That Stick gives Claude 50 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
 
 ## What it does
 
@@ -14,7 +14,7 @@ Ads That Stick gives Claude 49 ad formats, each with a template and an example, 
 - **Keeps it true.** Reviews, numbers, prices and deadlines must be real. If proof is missing, Claude asks for it or picks a format that doesn't need it. AI-generated video is never used as proof.
 - **Gives you everything per ad.** You get the text on the image, layout, caption, call to action, size, a simple test plan and what to do after the first results.
 
-## The 49 formats
+## The 50 formats
 
 | Group | Formats | Count |
 |---|---|---|
@@ -24,7 +24,7 @@ Ads That Stick gives Claude 49 ad formats, each with a template and an example, 
 | Interactive or offer | Tap your goals, Quiz, Free ticket, Demographic callout | 4 |
 | Visual style and content | Native, Doodle, Cartoon, Recipes, Sourcing, Greenscreen, Partnership carousels, Text on skin, Filling list, Swipe guide, The moment | 11 |
 | Promise, compare and surprise | The promise, With and without, Important update, The apology, Not only you, Turned up to ten | 6 |
-| True stories and real doubts | The test, The expensive lesson, Yes, but, In plain sight, How to without | 5 |
+| True stories, real doubts and real questions | The test, The expensive lesson, Yes, but, In plain sight, How to without, The everyday why | 6 |
 
 The video script goes: result first, problem, product, time-stamped proof, call to action. Two or three effects at most, each with a job. It also writes six different openings to choose from, and checks the music, the pictures and the caption before you post.
 
@@ -64,6 +64,7 @@ cp -r ads-that-stick/ads-that-stick ~/.claude/skills/
 
 - [Smooth Operator](https://github.com/hypelust/smooth-operator), for websites that feel crafted, not generated.
 - [SEO Scout](https://github.com/hypelust/seo-scout), for getting found on Google and in AI answers.
+- [appCOD](https://github.com/hypelust/appcod), for apps that are safe, fast and hard to break.
 - [Boost Your Mac](https://github.com/hypelust/boostyourmac), for a clean and quick Mac without a paid cleaner app.
 
 ## License
