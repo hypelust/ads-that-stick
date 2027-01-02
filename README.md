@@ -2,18 +2,19 @@
 
 A skill for Claude that plans, writes and designs social media ads people notice and remember.
 
-Ads That Stick gives Claude 44 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
+Ads That Stick gives Claude 49 ad formats, each with a template and an example, plus a 5 part script and movement rules for short video ads. It covers static images, carousels, stories and reels.
 
 ## What it does
 
 - **Asks for a short brief.** It asks what the product is, who it's for, the offer, the real proof you have, where the ad will run and which ads you like.
+- **Checks the offer first.** A good ad cannot save a weak offer, so it asks what people get, why they should believe it, how soon and how much work it is.
 - **Picks 3 to 5 formats.** It matches formats to your audience: people who don't know you yet, people comparing options, past visitors, or a new launch.
 - **Sells the scene, not the feature.** People forget numbers and remember what they can picture, so the ad shows the moment where the product helps.
 - **Keeps one idea per ad.** The hook should read in under 2 seconds on a phone, with about 20 words on the image and one call to action.
 - **Keeps it true.** Reviews, numbers, prices and deadlines must be real. If proof is missing, Claude asks for it or picks a format that doesn't need it. AI-generated video is never used as proof.
 - **Gives you everything per ad.** You get the text on the image, layout, caption, call to action, size, a simple test plan and what to do after the first results.
 
-## The 44 formats
+## The 49 formats
 
 | Group | Formats | Count |
 |---|---|---|
@@ -23,8 +24,9 @@ Ads That Stick gives Claude 44 ad formats, each with a template and an example, 
 | Interactive or offer | Tap your goals, Quiz, Free ticket, Demographic callout | 4 |
 | Visual style and content | Native, Doodle, Cartoon, Recipes, Sourcing, Greenscreen, Partnership carousels, Text on skin, Filling list, Swipe guide, The moment | 11 |
 | Promise, compare and surprise | The promise, With and without, Important update, The apology, Not only you, Turned up to ten | 6 |
+| True stories and real doubts | The test, The expensive lesson, Yes, but, In plain sight, How to without | 5 |
 
-The video script goes: result first, problem, product, time-stamped proof, call to action. Two or three effects at most, each with a job.
+The video script goes: result first, problem, product, time-stamped proof, call to action. Two or three effects at most, each with a job. It also writes six different openings to choose from, and checks the music, the pictures and the caption before you post.
 
 ## Install
 
