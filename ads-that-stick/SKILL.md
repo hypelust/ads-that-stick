@@ -1,11 +1,11 @@
 ---
 name: "ads-that-stick"
-description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 49 ad formats with templates, plus a short video ad script."
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 50 ad formats with templates, plus a short video ad script."
 ---
 
-# Ads That Stick: 49 formats that sell
+# Ads That Stick: 50 formats that sell
 
-Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
+Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill such as Smooth Operator.
 
 ## Step 1: Get the brief
 Ask only for what is missing, in one message:
@@ -31,7 +31,7 @@ Then write down the three biggest doubts people have. "Too expensive" often mean
 
 ## Step 2: Pick formats
 Choose 3 to 5 formats from different groups, so the test compares different ideas and not small variations.
-- Cold audience that does not know the product: Bold hooks, Explain it fast
+- Cold audience that does not know the product: Bold hooks, Explain it fast, The everyday why
 - Audience comparing options: Tier list, Let's talk numbers, X signs you, Sourcing, With and without, The promise
 - Warm audience that visited before: Notification offer, Free ticket, WhatsApp text, Receipt
 - New launch or a real change: Censored, Breaking news, X for X, Important update
@@ -63,7 +63,7 @@ Cover more than one stage: one ad for people who do not know they have the probl
 - Do not use another company's logo, or a customer's name or photo, without permission.
 - Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
 
-## The 49 formats
+## The 50 formats
 The examples use invented products. Replace every detail with real ones.
 
 ### Bold hooks
@@ -122,12 +122,13 @@ The examples use invented products. Replace every detail with real ones.
 43. **Not only you.** Tell people the problem is normal, then show the way out. Template: "You're not bad at [thing]. [Why it's hard]." Example: "You're not bad at houseplants. Your window faces north." for a plant lamp. No shame, and no medical claims.
 44. **Turned up to ten.** One exaggerated picture of the problem with a very plain headline. Template: "[Problem in 3 to 6 words]." Example: a suitcase as big as a bus, with "Packing for two days?" It must be clearly a joke, and never about someone's body.
 
-### True stories and real doubts
+### True stories, real doubts and real questions
 45. **The test.** Somebody really did it, for a stated time. Template: "I [did this] for [time]. [What happened]." Example: "I slept on a buckwheat pillow for 30 nights. Night 4 was the hard one." Show photos or clips from different days, and keep the bad moment in, because it makes the rest believable.
 46. **The expensive lesson.** Somebody paid for the mistakes, so the viewer does not have to. Template: "I spent [amount] on [things]. [The one worth keeping]." Example: "I bought 11 umbrellas in two winters. I still have this one." The amount and the purchases must be real.
 47. **Yes, but.** The customer's real doubt is the headline, and one fact that can be checked is the answer. Template: "'[Doubt].' [Fact]." Example: "'It won't fit in my kitchen.' It's 21 cm wide, like a sheet of paper." One doubt for each ad, in the words people really use.
 48. **In plain sight.** Something useful in a thing people already own. Template: "[Familiar thing] can [do this]. Most people never try it." Example: "Your camera bag has a rain cover. It's in the bottom pocket." It works well for people who already bought, and for features nobody finds.
 49. **How to without.** The result, without the part people hate. Template: "How to [result] without [hated part]." Example: "How to repaint a room without moving the sofa." The ad shows the way in 3 steps, and the product does one of them.
+50. **The everyday why.** One question about a thing everybody has held and nobody can explain, with the true answer. Template: "Why does [everyday thing] [do or have that]?" Example: "Why do jeans have that tiny pocket?" The answer is a pocket watch, and a jeans brand shows its own pair. Show the thing in the first picture and answer before the end. Check the answer at a good source, and pick a question that leads to the product.
 
 ## Short video ads: the proof script
 For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
@@ -155,20 +156,16 @@ The first line decides who stays, so never write only one. Write six, from at le
 - A mistake: "I washed wool wrong for 10 years."
 - A find: "There is a second zipper in this bag."
 - A doubt: "'It looks cheap.' Look closer."
+- A question: "Why do jeans have that tiny pocket?"
 - Against the usual advice: "Stop ironing linen."
 - The result: the clean window first, the product later.
 
 Then check each one:
 - It names the kind of answer. "A phone setting that saves battery" makes people curious. "You won't believe this" does not say what it is about, so people scroll on.
+- A question is about something people can touch. On one account, by its owner's count, questions about marbles and pasta passed 2 million views, and one about getting rich stayed under 10,000.
 - The video really gives what the line promises.
 - The first picture looks like a film paused in the middle of something: the hand is already pouring. No logo, no greeting, no slow start.
 - The text on screen has 3 to 7 words and sharpens the spoken line. The voice says "We washed this jacket fifty times", the text says "Wash 50".
-
-### Before it goes online
-- **Your own pictures.** Instagram does not recommend accounts to new people when most of their posts are copied from others. A border, a watermark or another speed does not make a video yours. Your own filming, voice or real editing does. An account gets back in when most of its posts from the last 30 days are its own.
-- **A clean file.** Export without the logo of another app. Instagram has said since 2021 that it shows videos with such marks to fewer new people. Your own logo is fine.
-- **Music you may use.** Songs from the normal library are not for ads. Use the library for businesses: the Commercial Music Library on TikTok, the Sound Collection on Facebook and Instagram. A track from one app is not automatically allowed on the other.
-- **A first line people can find.** Start the caption with the words a buyer would type: "Waterproof backpack for a 15 inch laptop" before the joke. Since July 2025, public posts of business and creator accounts on Instagram can also show up in Google.
 
 ### Movement on screen
 - Pick 2 or 3 effects for the whole video, and give each one a job. More than that looks like a template.
@@ -176,6 +173,12 @@ Then check each one:
 - Skip glitch effects and a shake on every cut. They pull the eye away from the product.
 - The first frame already shows the hook in full, because it is also the picture people see before the video plays.
 - Nothing flashes more than 3 times in one second, because fast flashes can trigger seizures.
+
+### Before it goes online
+- **Your own pictures.** Instagram does not recommend accounts to new people when most of their posts are copied from others. A border, a watermark or another speed does not make a video yours. Your own filming, voice or real editing does. An account gets back in when most of its posts from the last 30 days are its own.
+- **A clean file.** Export without the logo of another app. Instagram has said since 2021 that it shows videos with such marks to fewer new people. Your own logo is fine.
+- **Music you may use.** Songs from the normal library are not for ads. Use the library for businesses: the Commercial Music Library on TikTok, the Sound Collection on Facebook and Instagram. A track from one app is not automatically allowed on the other.
+- **A first line people can find.** Start the caption with the words a buyer would type: "Waterproof backpack for a 15 inch laptop" before the joke. Since July 2025, public posts of business and creator accounts on Instagram can also show up in Google.
 
 ## Step 5: Deliver
 For each ad give: the format name, why it fits this audience, the text on the image, a short layout description, the caption, the call to action and the size. When image or design tools are available, build the ad too.
