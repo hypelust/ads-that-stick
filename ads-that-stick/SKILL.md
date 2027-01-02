@@ -1,9 +1,9 @@
 ---
 name: "ads-that-stick"
-description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 38 ad formats with templates, plus a short video ad script."
+description: "Use when creating or planning ads for social media (static images, carousels, stories, short video ads and reels, ad concepts or ad copy): 44 ad formats with templates, plus a short video ad script."
 ---
 
-# Ads That Stick: 38 formats that sell
+# Ads That Stick: 44 formats that sell
 
 Use this skill to plan, write and design visual ads and short video ads. It covers ads only. For websites and landing pages, use a web design skill.
 
@@ -15,14 +15,17 @@ Ask only for what is missing, in one message:
 4. Where will it run (Instagram, Facebook, TikTok, X, Reddit)?
 5. Which ads do you like, and what do you like about them?
 
+Before writing, read real reviews, support messages and the comments under older ads. Use the customer's own words for the problem. A question that keeps coming back is an ad by itself.
+
 Use the brand's own logo, colors and fonts.
 
 ## Step 2: Pick formats
 Choose 3 to 5 formats from different groups, so the test compares different ideas and not small variations.
 - Cold audience that does not know the product: Bold hooks, Explain it fast
-- Audience comparing options: Tier list, Let's talk numbers, X signs you, Sourcing
+- Audience comparing options: Tier list, Let's talk numbers, X signs you, Sourcing, With and without, The promise
 - Warm audience that visited before: Notification offer, Free ticket, WhatsApp text, Receipt
-- New launch: Censored, Breaking news, X for X
+- New launch or a real change: Censored, Breaking news, X for X, Important update
+- People who blame themselves for the problem: Not only you
 - Software and digital products: X for X, Stat headline, X signs you, Side effect, Notification offer, Filling list
 - Teaching something people want to keep: Swipe guide, Filling list, Recipes
 - Selling a feeling, such as sleep, comfort, a gift or travel: The moment, Native, Sourcing
@@ -48,7 +51,7 @@ Cover more than one stage: one ad for people who do not know they have the probl
 - Do not use another company's logo, or a customer's name or photo, without permission.
 - Check the ad platform's current rules before publishing, especially for health, finance and personal attributes.
 
-## The 38 formats
+## The 44 formats
 The examples use invented products. Replace every detail with real ones.
 
 ### Bold hooks
@@ -99,6 +102,14 @@ The examples use invented products. Replace every detail with real ones.
 37. **Swipe guide.** A carousel worth saving. Template: cover with the promise, then one item per slide with its name, what you get and where to find it, then a last slide that says which one to start with. Example: "6 stretches for people who sit all day", ending with "Sore neck? Start with 2." Show the slide number, such as 3/8, keep the same layout on every slide, and put the product on one slide, not on all of them.
 38. **The moment.** One exact time and place where the product matters, and nothing else. Template: "[Time]. [Place]. [What happens]." with the product quietly in the picture. Example: "6:10. The baby is asleep at last. The door closes without a sound." for a soft door closer. No price and no list of features on the image. It must be something the product really does.
 
+### Promise, compare and surprise
+39. **The promise.** The guarantee is the headline. Template: "[Try it for this long]. [What they get back if not happy]." Example: "Sleep on it for 30 nights. Not yours? We come and take it back." The business must really keep it, and the conditions are in the caption.
+40. **With and without.** The same task done two ways, side by side. Template: "With [old way]: [result]. With [product]: [result]." Example: "With a paper list: 3 trips to the shop. With the shared list: 1." Use the same measure on both sides, and compare ways of doing it, not a named rival.
+41. **Important update.** A plain notice with one real change. Template: "Important update: [what changed]. [Date or price]." Example: "Important update: we now deliver on Sundays. From $3." Never make it look like a message from a bank, an app or the authorities.
+42. **The apology.** A playful sorry that turns into good news. Template: "We're sorry. [Real reason]. [Offer]." Example: "We're sorry. The green one sold out in 2 days. It's back, and delivery is on us." Never joke about safety, a recall or something that really hurt customers.
+43. **Not only you.** Tell people the problem is normal, then show the way out. Template: "You're not bad at [thing]. [Why it's hard]." Example: "You're not bad at houseplants. Your window faces north." for a plant lamp. No shame, and no medical claims.
+44. **Turned up to ten.** One exaggerated picture of the problem with a very plain headline. Template: "[Problem in 3 to 6 words]." Example: a suitcase as big as a bus, with "Packing for two days?" It must be clearly a joke, and never about someone's body.
+
 ## Short video ads: the proof script
 For a physical product, or any product with a visible result. Total length 20 to 40 seconds, vertical 9:16, filmed on a phone in a real place.
 
@@ -111,6 +122,7 @@ For a physical product, or any product with a visible result. Total length 20 to
 Rules:
 - Subtitles on every line, in the audience's own dialect, because many people watch without sound.
 - The person speaks like a customer, not an announcer.
+- The first 3 seconds have three parts: what people see, what they hear and what they read. Each one adds something. When all three say the same, two of them are wasted.
 - If the voice says "the link on screen", the link must be on screen.
 - AI-generated video is fine for mood shots and imagined scenes. Never use it for the result, a customer, a before and after, or the product doing something it cannot do.
 - Claim what the footage shows. "Collected this much in a week" is stronger and safer than "removes all moisture".
@@ -132,6 +144,8 @@ Suggest a simple test: run 3 to 5 formats with the same offer, audience and budg
 ### After the first results
 - Leave a winner alone. Make a copy and change one thing there, starting with the headline or the first 3 seconds.
 - A post that already did well without money is a good candidate for the next ad.
+- Look where people leave, and change only that part. They scroll past: change the first picture. They leave after 3 seconds: change what comes next. They watch but do not tap: make the offer clearer. They tap but do not buy: fix the page.
+- Test a new idea cheaply first, as a simple image or a phone video. Pay for a real shoot only after the idea has worked.
 - Judge by sales or leads once enough of them came in, not after one good day. Many clicks and few sales often mean that the page does not keep the promise of the ad.
 - A competitor's ad that has run for months is a hint that it works. Look in the public ad library (Meta, Google and TikTok have one), learn the idea, and never copy the ad.
 
@@ -145,3 +159,7 @@ Suggest a simple test: run 3 to 5 formats with the same offer, audience and budg
 - Do the ads in the set test different ideas?
 - Is there an ad for people who do not know the problem yet?
 - In a video, does the first frame show the hook, and does every effect have a job?
+- In a video, do the picture, the voice and the text each add something?
+
+## Credits
+Formats 39 to 44 and some notes on hooks and testing are based on ideas from Marketing Skills by Corey Haines, https://github.com/coreyhaines31/marketingskills, MIT License, rewritten in our own words with our own examples.
