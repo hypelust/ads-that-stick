@@ -8,6 +8,7 @@ Ads That Stick gives Claude 50 ad formats, each with a template and an example, 
 
 - **Asks for a short brief.** It asks what the product is, who it's for, the offer, the real proof you have, where the ad will run and which ads you like.
 - **Checks the offer first.** A good ad cannot save a weak offer, so it asks what people get, why they should believe it, how soon and how much work it is.
+- **Gets price and timing right.** One true comparison beside the price, a deadline that really ends, and the days when people are ready to begin something.
 - **Picks 3 to 5 formats.** It matches formats to your audience: people who don't know you yet, people comparing options, past visitors, or a new launch.
 - **Sells the scene, not the feature.** People forget numbers and remember what they can picture, so the ad shows the moment where the product helps.
 - **Keeps one idea per ad.** The hook should read in under 2 seconds on a phone, with about 20 words on the image and one call to action.
