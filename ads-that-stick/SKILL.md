@@ -29,6 +29,11 @@ Example: a course does not sell with "40 lessons". It sells with "Your first son
 
 Then write down the three biggest doubts people have. "Too expensive" often means "I am not sure it works for me", and "I have no time" often means "this looks like work". Each doubt can be its own ad (format 47).
 
+### Price and timing
+- Give the price one true comparison: the cost of the problem, the bigger pack or the price before. The amount people pay stays the biggest number, and the small one goes under it. Example: "$39.99 a year", and below it "about 11 cents a day".
+- Give a deadline its exact day and hour, then let it really end: "Until Sunday 10 January, 23:59". An offer that is extended again and again teaches people to wait.
+- For something people want to begin, such as a course, a gym or a planner, run the ad at a fresh start: a Monday, the first of the month, the new year or the end of a holiday. In a 2014 study, people made 63% more promises to reach a goal at the start of a week, and 145% more at the start of a year.
+
 ## Step 2: Pick formats
 Choose 3 to 5 formats from different groups, so the test compares different ideas and not small variations.
 - Cold audience that does not know the product: Bold hooks, Explain it fast, The everyday why
